@@ -3,11 +3,10 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
-Blogger
 Championat
 Chatujme.cz
 Codolio
+CyberDefenders
 DeviantArt
 Discord.bio
 GaiaOnline
@@ -30,7 +29,6 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
