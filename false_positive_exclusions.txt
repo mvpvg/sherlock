@@ -6,7 +6,6 @@ Apple Discussions
 Archive.org
 BabyRu
 Blogger
-Carbonmade
 Championat
 Chatujme.cz
 Codolio
@@ -17,8 +16,10 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
+Kongregate
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -34,7 +35,9 @@ Spotify
 Trakt
 TryHackMe
 Velomania
+Venmo
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
@@ -46,3 +49,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+threads
